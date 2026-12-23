@@ -3,5 +3,6 @@
   ## Hi 👋, i'm Lucas
 
   -I am studying Discord bots.
+  
   -Pronoun: he/him
 
