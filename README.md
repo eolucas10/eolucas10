@@ -6,6 +6,8 @@
   
   -Pronoun: he/him
 
+  -On my profile, you can learn about the functions and commands of Discord bots.
+
 ## 🌐 My social media
 
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1374500838088773793)
